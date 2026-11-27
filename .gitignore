@@ -1,0 +1,32 @@
+# Carpeta de compilación (CMake + Ninja)
+build/
+cmake-build-*/
+
+# Archivos que genera la compilación
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# Configuración local de editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos que crean macOS y Windows al copiar a la tarjeta microSD
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+System Volume Information/
