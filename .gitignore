@@ -4,6 +4,8 @@ cmake-build-*/
 
 # Archivos que genera la compilación
 *.uf2
+# ...excepto el binario listo para grabar en la Pico
+!binario/*.uf2
 *.elf
 *.bin
 *.hex

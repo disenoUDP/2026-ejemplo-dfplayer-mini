@@ -1,0 +1,10 @@
+Muestras de audio de este ejemplo
+Todas vienen de freesound.org y tienen licencia CC0 1.0 (dominio público).
+https://creativecommons.org/publicdomain/zero/1.0/deed.es
+
+0001.mp3: "shop_door_bell.wav", de 3bagbrew. Freesound, sonido n.º 57743. CC0 1.0. https://freesound.org/people/3bagbrew/sounds/57743/
+0002.mp3: "sea gulls.wav", de Snapper4298. Freesound, sonido n.º 166703. CC0 1.0. https://freesound.org/people/Snapper4298/sounds/166703/
+0003.mp3: "Tribe Drum Loop", de PearceWilsonKing. Freesound, sonido n.º 342465. CC0 1.0. https://freesound.org/people/PearceWilsonKing/sounds/342465/
+0004.mp3: "Piano G.wav", de pinkyfinger. Freesound, sonido n.º 68448. CC0 1.0. https://freesound.org/people/pinkyfinger/sounds/68448/
+0005.mp3: "cat meow", de tuberatanka. Freesound, sonido n.º 110011. CC0 1.0. https://freesound.org/people/tuberatanka/sounds/110011/
+0006.mp3: "Big rain drops (1).MP3", de macdaddyno1. Freesound, sonido n.º 396484. CC0 1.0. https://freesound.org/people/macdaddyno1/sounds/396484/
